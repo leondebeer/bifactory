@@ -112,9 +112,15 @@ results <- run_comparison(spec, mplus_folder = "path/to/mplus_output")
 
 ## Citation
 
-```r
-citation("bifactory")
-```
+If you use `bifactory`, please cite the paper:
+
+De Beer, L. T., Morin, A. J. S., Silvestrin, M., Bianchi, R., & Goretzko, D. (2026). bifactory: An R Package for Bifactor Exploratory Structural Equation Modeling with Ordinal Data. *Structural Equation Modeling: A Multidisciplinary Journal*, 1–9. https://doi.org/10.1080/10705511.2026.2740611
+
+To cite the version of the software you used, also cite the package:
+
+De Beer, L. T. (2026). *bifactory: (Bifactor) ESEM with continuous (MLR) or ordinal (WLSMV) data* (Version 0.6.2) [R package]. https://doi.org/10.32614/CRAN.package.bifactory
+
+In R, `citation("bifactory")` gives both references, with BibTeX entries.
 
 ## Contributing
 

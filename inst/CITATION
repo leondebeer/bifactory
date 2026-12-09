@@ -1,0 +1,33 @@
+citHeader("To cite bifactory in publications, please cite the paper. To cite the version of the software you used, also cite the package.")
+
+bibentry(
+  bibtype = "Article",
+  title   = "{bifactory}: An {R} Package for Bifactor Exploratory Structural Equation Modeling with Ordinal Data",
+  author  = c(person("Leon T.", "De Beer"),
+              person("Alexandre J. S.", "Morin"),
+              person("Mateus", "Silvestrin"),
+              person("Renzo", "Bianchi"),
+              person("David", "Goretzko")),
+  journal = "Structural Equation Modeling: A Multidisciplinary Journal",
+  year    = "2026",
+  pages   = "1--9",
+  doi     = "10.1080/10705511.2026.2740611",
+  textVersion = paste(
+    "De Beer, L. T., Morin, A. J. S., Silvestrin, M., Bianchi, R., & Goretzko, D. (2026).",
+    "bifactory: An R Package for Bifactor Exploratory Structural Equation Modeling with Ordinal Data.",
+    "Structural Equation Modeling: A Multidisciplinary Journal, 1-9.",
+    "https://doi.org/10.1080/10705511.2026.2740611")
+)
+
+bibentry(
+  bibtype = "Manual",
+  title   = paste0("{bifactory}: ", meta$Title),
+  author  = person("Leon T.", "De Beer"),
+  year    = "2026",
+  note    = paste("R package version", meta$Version),
+  doi     = "10.32614/CRAN.package.bifactory",
+  url     = "https://CRAN.R-project.org/package=bifactory",
+  textVersion = paste0(
+    "De Beer, L. T. (2026). bifactory: (Bifactor) ESEM with continuous (MLR) or ordinal (WLSMV) data ",
+    "(Version ", meta$Version, ") [R package]. https://doi.org/10.32614/CRAN.package.bifactory")
+)

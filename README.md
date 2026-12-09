@@ -18,6 +18,14 @@ For the CFA, ESEM and B-ESEM fits, loadings, standard errors and fit indices
 follow Mplus conventions, so a model can be checked against an established
 reference implementation.
 
+SRMR follows the published Mplus formula
+([Asparouhov & Muthén, 2018, "SRMR in Mplus"](https://www.statmodel.com/download/SRMR2.pdf))
+in every model. For continuous items it uses correlation, variance and
+standardized-mean residuals, and for ordinal items polychoric and
+category-probability residuals. Multi-group values are pooled by group sample
+size. In the validation runs, the values match Mplus 9 to three decimals.
+lavaan's own SRMR uses a different formula, so its value can differ.
+
 The distinctive piece is the **ordered bifactor ESEM** path: a custom diagonally
 weighted least squares (DWLS) routine over polychoric correlations, with an
 orthogonal target rotation, a mean-and-variance-adjusted scaled chi-square, and

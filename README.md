@@ -1,6 +1,6 @@
 # bifactory
 
-**Note:** Since the publication process and publication in
+**Publication updates:** Since the publication process and publication in
 [Structural Equation Modeling](https://doi.org/10.1080/10705511.2026.2740611),
 further optimizations have been made.
 

@@ -1,13 +1,18 @@
 # bifactory
 
+**Note:** Since the publication process and publication in
+[Structural Equation Modeling](https://doi.org/10.1080/10705511.2026.2740611),
+further optimizations have been made.
+
 **Bifactor ESEM, ESEM, and CFA — with multi-group measurement invariance —
 for continuous and ordered data in R.**
 
 `bifactory` fits Exploratory Structural Equation Models (ESEM), bifactor ESEM
-(B-ESEM), and Confirmatory Factor Analysis (CFA), and runs multi-group
-measurement invariance. It combines EFA-style rotation (via **GPArotation** /
-**psych**) with structural estimation (via **lavaan**), and handles both
-continuous data (MLR) and ordered/Likert data (WLSMV).
+(B-ESEM) and Confirmatory Factor Analysis (CFA), and runs multi-group
+measurement invariance. **lavaan** does the estimation and, for most models,
+the rotation. The custom DWLS paths for ordinal data (`besem_ordered()` and
+`esem_ordered(method = "rotation")`) rotate with **GPArotation**. It handles
+continuous data (MLR) and ordinal (Likert) data (WLSMV).
 
 For the CFA, ESEM and B-ESEM fits, loadings, standard errors and fit indices
 follow Mplus conventions, so a model can be checked against an established
